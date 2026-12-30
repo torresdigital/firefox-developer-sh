@@ -18,14 +18,14 @@
  copie e cole o comando abaixo no seu terminal, clique nos dois pequenos quadrados na direita para copiar todo o comando.
 
 ```
-sudo rm -Rf firefox-developer-sh* &&
-git clone https://github.com/atorresbr/firefox-developer-sh.git &&
-cd firefox-developer-sh &&
-chmod +x firefox-developer-pt-br.sh &&
-sudo ./firefox-developer-pt-br.sh &&
+sudo rm -Rf firefox-developer-sh* && \
+git clone https://github.com/atorresbr/firefox-developer-sh.git && \
+cd firefox-developer-sh && \
+chmod +x firefox-developer-pt-br.sh && \
+sudo ./firefox-developer-pt-br.sh && \
 cd .. && \
 
- firefox-developer
+firefox-developer
 ```
 
 ###  🇺🇲 🌀 Firefox Developer Edition English Version.
@@ -34,29 +34,30 @@ cd .. && \
 just use this command below. Copy using the two littles squares on left, paste on your terminal, and press Enter.
 
 ```
-sudo rm -Rf firefox-developer-sh* &&
-git clone https://github.com/atorresbr/firefox-developer-sh.git &&
-cd firefox-developer-sh && 
-chmod +x firefox-developer-en-us.sh && 
-sudo ./firefox-developer-en-us.sh &&
- cd .. && \
+sudo rm -Rf firefox-developer-sh* && \
+git clone https://github.com/atorresbr/firefox-developer-sh.git && \
+cd firefox-developer-sh && \
+chmod +x firefox-developer-en-us.sh && \
+sudo ./firefox-developer-en-us.sh && \
+cd .. && \
 
- firefox-developer
+firefox-developer
 ```
 ### 🇪🇸 🌀 Firefox Developer Edition:  Version en Español
 
 ### 1 - Git y Download 
 Copie y pegue el siguiente comando en su terminal, haga clic en los dos pequeños cuadrados a la derecha para copiar el comando completo.
 
-```
-sudo rm -Rf firefox-developer-sh* &&
-git clone https://github.com/atorresbr/firefox-developer-sh.git &&
-cd firefox-developer-sh &&
-chmod +x firefox-developer-es-es.sh &&
-sudo ./firefox-developer-es-es.sh &&
+``` Español
+
+sudo rm -Rf firefox-developer-sh* && \
+git clone https://github.com/atorresbr/firefox-developer-sh.git && \
+cd firefox-developer-sh && \
+chmod +x firefox-developer-es-es.sh && \
+sudo ./firefox-developer-es-es.sh && \
 cd .. && \
 
- firefox-developer
+firefox-developer
 
 ```
 
